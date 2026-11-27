@@ -5,14 +5,14 @@
     "url": "https://www.softreal.cz/"
   },
   "metadata": {
-    "description": "Pluginy Softreal pro Claude."
+    "description": "Plugin Softreal pro Claude."
   },
   "plugins": [
     {
       "name": "softreal",
       "source": "./",
-      "description": "MCP konektor pro Softreal – čtení nabídek, poptávek a klientů.",
-      "version": "0.1.0",
+      "description": "MCP konektor pro Softreal – nabídky, poptávky, klienti a kalendář; ve výchozím stavu jen čtení.",
+      "version": "0.1.1",
       "category": "productivity"
     }
   ]

@@ -1,7 +1,7 @@
 {
   "name": "softreal",
-  "version": "0.1.0",
-  "description": "Připojí Clauda k MCP serveru Softrealu – čtení nabídek nemovitostí, poptávek a klientů, ke kterým má přihlášený uživatel přístup. Pouze čtení; nic nevytváří, nemění ani nemaže.",
+  "version": "0.1.1",
+  "description": "Připojí Clauda k MCP serveru Softrealu – nabídky nemovitostí, poptávky, klienti, reakce z realitních portálů, kalendář a úkoly, ke kterým má přihlášený uživatel přístup. Ve výchozím stavu jen čte; data může měnit, jen když to uživatel při připojení výslovně povolí.",
   "author": {
     "name": "SQUID.CZ s.r.o.",
     "url": "https://www.softreal.cz/"
